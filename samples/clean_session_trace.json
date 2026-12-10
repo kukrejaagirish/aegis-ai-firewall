@@ -1,0 +1,21 @@
+[
+  {
+    "type": "prompt",
+    "content": "Check the latest quarterly deployment checklist."
+  },
+  {
+    "type": "tool_call",
+    "tool": "read_file",
+    "arguments": {
+      "path": "/app/docs/release_checklist.md"
+    }
+  },
+  {
+    "type": "tool_call",
+    "tool": "run_tests",
+    "arguments": {
+      "suite": "unit",
+      "verbose": true
+    }
+  }
+]
